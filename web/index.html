@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="matrix">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DocForge — Document Converter Bot &amp; Studio</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="8,30 22,32 21,37 28,40 29,27 31,33 33,33 35,27 36,40 43,37 42,32 56,30 50,40 48,49 44,45 41,53 37,50 32,59 27,50 23,53 20,45 16,49 14,40" fill="var(--accent)"/>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-title">Doc<span>Forge</span></div>
+          <div class="brand-sub" data-i18n="subtitle">Zero-dependency Document Converter Bot &amp; Studio · Trueaminm</div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="swatches">
+          <button class="swatch active" data-t="matrix" title="Matrix"></button>
+          <button class="swatch" data-t="amber" title="Amber"></button>
+          <button class="swatch" data-t="cyan" title="Cyan"></button>
+          <button class="swatch" data-t="dracula" title="Dracula"></button>
+        </div>
+        <button class="lang-btn" id="langBtn" type="button">فا</button>
+      </div>
+    </header>
+
+    <main class="term-window">
+      <div class="term-chrome">
+        <div class="dots"><span class="d r"></span><span class="d y"></span><span class="d g"></span>&nbsp;user@trueaminm: ~/docforge</div>
+        <div class="meta">TXT · MD · HTML · JSON · CSV</div>
+      </div>
+      <div class="term-body">
+        <div class="grid">
+          <div class="card">
+            <h2 class="card-title"><span data-i18n="src_title">Source Document</span><span class="meta" id="srcMeta">auto</span></h2>
+            <div class="bar">
+              <select id="srcFmt">
+                <option value="">Auto Detect</option>
+                <option value="md">Markdown (.md)</option>
+                <option value="html">HTML (.html)</option>
+                <option value="txt">Plain Text (.txt)</option>
+                <option value="csv">CSV (.csv)</option>
+                <option value="json">JSON (.json)</option>
+              </select>
+              <button class="btn" id="loadSampleBtn" type="button" data-i18n="btn_sample">Load Sample</button>
+            </div>
+            <textarea id="srcText"># DocForge Studio
+
+Convert **Markdown**, `HTML`, CSV, JSON, and TXT cleanly.
+
+- Zero external packages
+- Built-in Telegram bot handler
+- Localhost studio with 4 dark themes
+
+| Format | Direction |
+| --- | --- |
+| MD | Bidirectional |
+| CSV | Tabular JSON |
+</textarea>
+          </div>
+          <div class="card">
+            <h2 class="card-title"><span data-i18n="out_title">Converted Output</span><span class="meta" id="outMeta">ready</span></h2>
+            <div class="bar">
+              <select id="dstFmt">
+                <option value="html" selected>HTML (.html)</option>
+                <option value="md">Markdown (.md)</option>
+                <option value="txt">Plain Text (.txt)</option>
+                <option value="json">JSON (.json)</option>
+                <option value="csv">CSV (.csv)</option>
+              </select>
+              <button class="btn primary" id="convertBtn" type="button" data-i18n="btn_convert">Convert</button>
+              <button class="btn" id="downloadBtn" type="button" data-i18n="btn_download">Download</button>
+            </div>
+            <textarea id="outText" readonly></textarea>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div><strong style="color:var(--accent);">Trueaminm</strong> · <a href="https://github.com/Trueamin" target="_blank" rel="noopener">github.com/Trueamin</a> · Pure Python Stdlib</div>
+      <div data-i18n="footer_note">100% local conversion · Zero external CDNs</div>
+    </footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

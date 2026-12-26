@@ -1,0 +1,26 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Secrets & local bot config
+.env
+.env.*
+config.local.json
+config.json
+
+# Runtime files
+*.db
+*.db-wal
+*.db-shm
+docforge-output/
+tmp_convert/
+
+# OS & editor files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
